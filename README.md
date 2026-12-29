@@ -1,11 +1,11 @@
-# Việt Hóa Baldur's Gate 3 — Toàn Diện Song Bản 100 / 50 (v4.1.1.7631656.27 • VNT93)
+# Việt Hóa Baldur's Gate 3 — Toàn Diện Song Bản 100 / 50 (v4.1.1.7631656.28 • VNT93)
 
 <p align="center">
   <img src="Hướng%20dẫn/Media/BG3_VietHoa_Banner.png" alt="Việt Hóa Baldur's Gate 3 — Song Bản 100 / 50 (VNT93)" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v4.1.1.7631656.27-2ea44f?style=flat-square" alt="Phiên bản: v4.1.1.7631656.27">
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v4.1.1.7631656.28-2ea44f?style=flat-square" alt="Phiên bản: v4.1.1.7631656.28">
   <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-Patch%208%20%E2%80%A2%20DX11%20%26%20Vulkan-0969da?style=flat-square" alt="Tương thích: Patch 8 • DX11 & Vulkan">
   <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-232.878%20Chu%E1%BB%97i%20%E2%80%A2%20100%25-8250df?style=flat-square" alt="Độ phủ: 232.878 Chuỗi • 100%">
   <img src="https://img.shields.io/badge/An%20to%C3%A0n-Kh%C3%B4ng%20ghi%20%C4%91%C3%A8%20Data%5C-1f883d?style=flat-square" alt="An toàn: Không ghi đè Data\">
@@ -34,7 +34,7 @@
 
 ## ✨ Tính năng nổi bật
 
-- **Đại tu văn phong, xưng hô & sắc thái thoại toàn diện (`v4.1.1.7631656.25 – .27`):** Rà soát và tinh chỉnh trọn bộ `232.878` dòng hội thoại, mô tả phép thuật/vật phẩm, sách truyện và giao diện theo chuẩn *Forgotten Realms / D&D 5e*; chuẩn hóa toàn diện xưng hô 4 ô, thứ bậc anh/chị–em gia tộc, chuyển giọng trở mặt (`HOSTILITY_FLIP`), giới tính ngôi 2/ngôi 3, số nhiều ngôi thứ hai, NPC trẻ em ẩn và khắc phục triệt để lỗi dịch nhầm từ đồng âm trên giao diện/phím bấm.
+- **Đại tu văn phong, xưng hô & sắc thái thoại toàn diện (`v4.1.1.7631656.25 – .28`):** Rà soát và tinh chỉnh trọn bộ `232.878` dòng hội thoại, mô tả phép thuật/vật phẩm, sách truyện và giao diện theo chuẩn *Forgotten Realms / D&D 5e*; đối chiếu trực tiếp dữ liệu hệ thống & đồ thị hội thoại có hướng của game (`43.589` nút chuyển tiếp câm và nút giao kim cương) kết hợp 16 lăng kính chuẩn hóa xưng hô 4 ô, thứ bậc anh/chị–em gia tộc, chuyển giọng trở mặt (`HOSTILITY_FLIP`), giới tính ngôi 2/ngôi 3, số nhiều ngôi thứ hai, NPC trẻ em ẩn và khắc phục triệt để lỗi dịch nhầm từ đồng âm trên giao diện/phím bấm.
 - **Tích hợp 3 chế độ ngôn ngữ — Đổi nóng tức thì ngay trong game (`Ctrl + F10` / `F9`):**
   - **`TIẾNG VIỆT 100`:** Việt hóa trọn vẹn 100% toàn bộ văn bản (hội thoại, cốt truyện, phép thuật, vật phẩm, kỹ năng, địa danh, nhiệm vụ).
   - **`TIẾNG VIỆT 50`:** Cốt truyện, hội thoại và mô tả bằng tiếng Việt; giữ nguyên tên phép thuật, trang bị, nội tại (`Feats`), trạng thái (`Statuses`), lớp nhân vật, chủng loài, địa danh, thế lực và cơ chế D&D gốc tiếng Anh để tiện tra cứu Wiki/Build.
@@ -130,7 +130,19 @@ Thư mục `Data\` gốc của game chưa từng bị chỉnh sửa nên game l�
 ## 📋 Lịch sử cập nhật
 
 <details open>
-<summary>Xem chi tiết các phiên bản gần nhất (v4.1.1.7631656.22 → v4.1.1.7631656.27)</summary>
+<summary><strong>v4.1.1.7631656.28 (29-12-2026 — Đồng bộ xưng hô theo đồ thị hội thoại & dữ liệu hệ thống game)</strong></summary>
+
+- **Quét 16 lăng kính kết hợp đồ thị hội thoại có hướng & ưu tiên 100% mô tả hệ thống game:**
+  - Đối chiếu trực tiếp toàn bộ bảng nhân vật, tóm tắt cảnh (`synopsis`), ghi chú biên kịch (`node_context`), cờ kiểm tra (`check_flags`) và đồ thị hội thoại có hướng (bao gồm nút giao kim cương và `43.589` nút chuyển tiếp câm `Jump`/`Alias`/`RollResult`) để phát hiện các cú nhảy xưng hô xuyên tệp mà bản dịch phẳng không thấy.
+- **Hiệu chỉnh chính xác `99` dòng hội thoại gốc đồng bộ cả `TIẾNG VIỆT 100` & `TIẾNG VIỆT 50` (`0 / 468.724` lỗi QA):**
+  - **Chuỗi hội thoại & nhánh rẽ chính:** Liền mạch hoàn toàn chuỗi KO 4 nút của *Zevlor* (`DEN_TieflingLeader`), *Jeorna*, *Nine-Fingers Keene* (kể cả cảnh đối chất *Minsc*), *Lorroakan*, nhánh phản bội Xưởng đúc & Rivington của *Wulbren*, *Jaheira & Thuyền trưởng Leafsong* tại Đền Bhaal, *Thám tử Valeria* sau vụ Dolor (`5/5` câu `tôi – cậu`), ký ức *Cô hầu gái BrainReader* (`9/9` câu), *Boss Friol*, *Trung sĩ Thrinn*, *Oskar Fevras*, *Golbraith*, *Shadowheart*, *Dame Aylin* (`"Ta và nàng"` loại trừ người nghe) và *Minsc*.
+  - **Nhất quán toàn cục & chuỗi thoại xuyên tệp:** Thống nhất `27/27` dòng của *Marcoryl* (`tôi/chúng tôi – các người`), chuỗi *Barcus Wroot* & *Zanner Toobin* tại Xưởng đúc, *Asharak* & *Memnos*, *Head Clerk Meadhoney* (`tôi – ngài`), *Cai ngục Tháp Trăng Mọc*, *Wulbren* trong ngục, *Anders*, *Novice Grumm*, *Hề Dribbles* (câu chẻ đôi giữa hai tệp), *Thợ rèn Gyldro*, *Blaze Elin*, vong hồn *Kerri Evenfield*, *Danis* cùng các thị dân Baldur's Gate.
+  - **Kiểm chứng hồi quy `100%`:** Vượt trọn bộ `15/15` trình kiểm thử hồi quy lũy kế (`V3.4` ➔ `V3.18`), `7/7` bài kiểm thử C++ (`test_harness.exe`), `test_imgui_check.exe`, `6/6` AOB và toàn vẹn `3/3` ảnh `LoadingScreen`.
+
+</details>
+
+<details>
+<summary>Xem chi tiết các phiên bản trước (v4.1.1.7631656.22 → v4.1.1.7631656.27)</summary>
 
 - **v4.1.1.7631656.27 (29-12-2026 — Đại tu & chuẩn hóa toàn diện xưng hô, vai vế, gia tộc & giới tính):**
   - Thực hiện 13 vòng rà soát xưng hô chuyên sâu 16 lăng kính đối chiếu đa ngôn ngữ (`Đức / Nga / Nhật / Trung`) và chuẩn hóa hơn **`700+` dòng gốc + `88` dòng giới tính** đồng bộ cả **`TIẾNG VIỆT 100`** và **`TIẾNG VIỆT 50`** (`0 / 468.724` lỗi QA).
