@@ -1,11 +1,11 @@
-# Việt Hóa Baldur's Gate 3 — Toàn Diện Song Bản 100 / 50 (v4.1.1.7631656.26 • VNT93)
+# Việt Hóa Baldur's Gate 3 — Toàn Diện Song Bản 100 / 50 (v4.1.1.7631656.27 • VNT93)
 
 <p align="center">
   <img src="Hướng%20dẫn/Media/BG3_VietHoa_Banner.png" alt="Việt Hóa Baldur's Gate 3 — Song Bản 100 / 50 (VNT93)" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v4.1.1.7631656.26-2ea44f?style=flat-square" alt="Phiên bản: v4.1.1.7631656.26">
+  <img src="https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v4.1.1.7631656.27-2ea44f?style=flat-square" alt="Phiên bản: v4.1.1.7631656.27">
   <img src="https://img.shields.io/badge/T%C6%B0%C6%A1ng%20th%C3%ADch-Patch%208%20%E2%80%A2%20DX11%20%26%20Vulkan-0969da?style=flat-square" alt="Tương thích: Patch 8 • DX11 & Vulkan">
   <img src="https://img.shields.io/badge/%C4%90%E1%BB%99%20ph%E1%BB%A7-232.878%20Chu%E1%BB%97i%20%E2%80%A2%20100%25-8250df?style=flat-square" alt="Độ phủ: 232.878 Chuỗi • 100%">
   <img src="https://img.shields.io/badge/An%20to%C3%A0n-Kh%C3%B4ng%20ghi%20%C4%91%C3%A8%20Data%5C-1f883d?style=flat-square" alt="An toàn: Không ghi đè Data\">
@@ -34,7 +34,7 @@
 
 ## ✨ Tính năng nổi bật
 
-- **Đại tu văn phong & sắc thái thoại toàn diện (`v4.1.1.7631656.25 – .26`):** Rà soát và tinh chỉnh trọn bộ `232.878` dòng hội thoại, mô tả phép thuật/vật phẩm, sách truyện và giao diện theo chuẩn *Forgotten Realms / D&D 5e*; chuẩn hóa vai vế/cấp bậc, thán từ cảm xúc, số nhiều ngôi thứ hai, xưng hô NPC trẻ em và khắc phục triệt để lỗi dịch nhầm từ đồng âm trên giao diện/phím bấm.
+- **Đại tu văn phong, xưng hô & sắc thái thoại toàn diện (`v4.1.1.7631656.25 – .27`):** Rà soát và tinh chỉnh trọn bộ `232.878` dòng hội thoại, mô tả phép thuật/vật phẩm, sách truyện và giao diện theo chuẩn *Forgotten Realms / D&D 5e*; chuẩn hóa toàn diện xưng hô 4 ô, thứ bậc anh/chị–em gia tộc, chuyển giọng trở mặt (`HOSTILITY_FLIP`), giới tính ngôi 2/ngôi 3, số nhiều ngôi thứ hai, NPC trẻ em ẩn và khắc phục triệt để lỗi dịch nhầm từ đồng âm trên giao diện/phím bấm.
 - **Tích hợp 3 chế độ ngôn ngữ — Đổi nóng tức thì ngay trong game (`Ctrl + F10` / `F9`):**
   - **`TIẾNG VIỆT 100`:** Việt hóa trọn vẹn 100% toàn bộ văn bản (hội thoại, cốt truyện, phép thuật, vật phẩm, kỹ năng, địa danh, nhiệm vụ).
   - **`TIẾNG VIỆT 50`:** Cốt truyện, hội thoại và mô tả bằng tiếng Việt; giữ nguyên tên phép thuật, trang bị, nội tại (`Feats`), trạng thái (`Statuses`), lớp nhân vật, chủng loài, địa danh, thế lực và cơ chế D&D gốc tiếng Anh để tiện tra cứu Wiki/Build.
@@ -130,8 +130,13 @@ Thư mục `Data\` gốc của game chưa từng bị chỉnh sửa nên game l�
 ## 📋 Lịch sử cập nhật
 
 <details open>
-<summary>Xem chi tiết các phiên bản gần nhất (v4.1.1.7631656.22 → v4.1.1.7631656.26)</summary>
+<summary>Xem chi tiết các phiên bản gần nhất (v4.1.1.7631656.22 → v4.1.1.7631656.27)</summary>
 
+- **v4.1.1.7631656.27 (29-12-2026 — Đại tu & chuẩn hóa toàn diện xưng hô, vai vế, gia tộc & giới tính):**
+  - Thực hiện 13 vòng rà soát xưng hô chuyên sâu 16 lăng kính đối chiếu đa ngôn ngữ (`Đức / Nga / Nhật / Trung`) và chuẩn hóa hơn **`700+` dòng gốc + `88` dòng giới tính** đồng bộ cả **`TIẾNG VIỆT 100`** và **`TIẾNG VIỆT 50`** (`0 / 468.724` lỗi QA).
+  - **Thứ bậc gia tộc & anh/chị–em ruột:** Đồng bộ 100% vai vế cho *Sorn & Nym Orlith* (`anh trai / em gái` cả 7 dòng thoại nền), *Korrilla & Hope* (`chị / em gái` cả 3 quyển ghi chép lẫn hội thoại), *Arka & Kanon* (`chị gái / em trai`), *Rolan / Lia / Cal* (`anh cả / chị / em út`), *Dalyria / Petras*, *Mayrina / Johl / Demir*, *Figaro / Carmen* và gia đình *Jaheira*.
+  - **Nhất quán hồ sơ nhân vật & chuyển giọng trở mặt:** Khóa chuẩn *Ketheric Thorm* (`0` `bạn`), *Dame Aylin* (`298/298`), *Sarevok*, *Kar'niss* (`229/229`), *He Who Was* (tách riêng 21 câu nhập hồn Madeline), *Thám tử Valeria* (`133/133` `tôi – cậu`, giữ cú lật giọng `Ngươi`), *Derryth Bonecloak* (`254/254`), *Ettvard Needle* (`57/57`), *Lucretious* (`44/44`), *Abdirak* (`74/74`), *Manip Falcäo* (`14/14`), *Saer Grotpoll*, *Youth Varrl*, *Slick Inatra*, *Umbrenne*; xóa sạch `0/57.154` xung đột `tôi + mày` trên lời thoại Người chơi.
+  - **Độ tuổi ẩn, giới tính ngôi 2/ngôi 3 & câu song sinh cao trào:** Chuẩn hóa *Cậu Bé Hàu Dringo*, *Li'l Fezmor*, *Gấu Cú Con*, *Ptaris* (`51/51`); sửa `49` dòng trẻ Tiefling gọi bé gái *Mol* & *Ide* thành `cô ấy / chị ấy`; sửa câu mở màn tàu Nautiloid gọi *Lae'zel* là `cô`; sửa câu cao trào **Astarion → Cazador** (*"Đến lúc ta thế chỗ ngươi rồi."*), chuỗi thơ **Bernard → Lenore** (`anh – em`), **Z'rell → Minthara** số ít (`Ngươi`), **Ulma**, **Minsc**, **Minthara**, **Sazza**, tiêu đề *Baldur's Mouth*, thư phẫn nộ *Isobel* và `5` từ đồng âm giao diện.
 - **v4.1.1.7631656.26 (24-12-2026 — Rà soát sắc thái thoại & sửa triệt để từ đồng âm giao diện):**
   - Rà soát ngữ dụng chuyên sâu trên `3.827` câu thoại trọng điểm và nâng cấp **`889` dòng gốc + `4` dòng giới tính** (`0` lỗi QA): chuẩn hóa sắc thái vai vế/cấp bậc (`410` dòng), phục hồi thán từ & nhịp cảm xúc tự nhiên (`240` dòng), phân biệt chính xác đại từ ngôi thứ hai số nhiều (`127` dòng), tinh chỉnh khí chất/tính khí (`100` dòng), độ tuổi (`7` dòng) và chuyển giọng nổi giận (`5` dòng).
   - Sửa triệt để **`16` lỗi từ đồng âm giao diện & tên phím** (đồng bộ cả `TIẾNG VIỆT 100` & `TIẾNG VIỆT 50`): `Performance` trong cài đặt Đồ họa/DLSS (*Biểu diễn* → **`Hiệu năng`**), `Steam Cloud` (*Mây hơi nước* → **`Steam Cloud`**), `Scroll` (*Cuộn phép* → **`Cuộn`**), `Plant` (*Thực vật* → **`Đặt vào`**), `Size` (*Kích cỡ* → **`Dung lượng`**), cùng các phím `Return`, `Esc`, `Command`, `Option`, `Insert`, `Gạch chéo` (`Slash`), `Dấu nháy` (`Quote`) và ``Phím ` `` (`Grave`).
